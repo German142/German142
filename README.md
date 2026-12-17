@@ -11,7 +11,7 @@
 **Founder · Web3 Builder · Freelance Economy Pioneer**
 
 [![X](https://img.shields.io/badge/Follow-%40germanarc1-black?style=for-the-badge&logo=x)](https://x.com/germanarc1)
-[![Reejob](https://img.shields.io/badge/Reejob-Beta-2DD4BF?style=for-the-badge)](https://ree-job.com)
+[![Reejob](https://img.shields.io/badge/Reejob-2DD4BF?style=for-the-badge)](https://ree-job.com)
 [![Telegram](https://img.shields.io/badge/Community-Telegram-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/reejob_1bot)
 
 </div>
@@ -71,7 +71,7 @@ The talent layer for this future doesn't exist yet. **We're building it.**
 
 - 𝕏 Twitter: [@germanarc1](https://x.com/germanarc1)
 - 💬 Telegram: [@reejob_1bot](https://t.me/reejob_1bot)
-- 🌐 Website: ree-job.com ( BETA )
+- 🌐 Website: ree-job.com
 
 ---
 

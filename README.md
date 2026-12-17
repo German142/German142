@@ -61,8 +61,8 @@ The talent layer for this future doesn't exist yet. **We're building it.**
 | Quarter | Milestone | Status |
 |---------|-----------|--------|
 | Q1 2026 | Beta Platform + Community | ✅ Live |
-| Q2 2026 | Public Launch + Escrow | 🔄 Building |
-| Q3 2026 | AI Matching + Mobile App | 🔜 Soon |
+| Q2 2026 | Public Launch + Escrow | ✅ Live |
+| Q3 2026 | AI Matching + Mobile App | ✅ Live |
 | Q4 2026 | 100K Users + Series A | 🎯 Goal |
 
 ---
